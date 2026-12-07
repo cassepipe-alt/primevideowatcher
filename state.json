@@ -2931,14 +2931,121 @@
     "tv:342696": {
       "title": "Plein",
       "first_seen": "2026-11-30T19:47:20Z"
+    },
+    "movie:1479018": {
+      "title": "Art of Murder",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1771940": {
+      "title": "Yes, Christmas",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1137888": {
+      "title": "The Man with the Bag",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1853310": {
+      "title": "AGONY",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1853649": {
+      "title": "Amphibi-Man",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1786829": {
+      "title": "An Unexpected Christmas Plan",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1771047": {
+      "title": "A Match for Mr. Christmas",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1676647": {
+      "title": "Inside the Mind of Quentin Tarantino",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1857518": {
+      "title": "The Cunning",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1578488": {
+      "title": "Merry Christmas Aubrey Flint",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1794864": {
+      "title": "Wrapped in Christmas Memories",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1727172": {
+      "title": "The Royal Christmas Mix-Up",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1417842": {
+      "title": "Ralph's Perfekt Christmas",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1789826": {
+      "title": "Merry Christmas, Ms. Christmas",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1479481": {
+      "title": "Terrestrial",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1443151": {
+      "title": "Double Trouble",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1215921": {
+      "title": "Last Train to Fortune",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1491739": {
+      "title": "Christmas in Chicago",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1412214": {
+      "title": "The Kidnapping of a President",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1364401": {
+      "title": "Come with Me",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1706696": {
+      "title": "Elijah Peel",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1800530": {
+      "title": "Toxic Traits Anthology",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:258862": {
+      "title": "Sacred Jewel",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:336787": {
+      "title": "Quiz from God",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:337600": {
+      "title": "The Boy Who Stole Billions",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:343613": {
+      "title": "Seeds of the Game",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:344519": {
+      "title": "nova：新星",
+      "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "tv:318946": {
+      "title": "Icons Unearthed: Transformers",
+      "first_seen": "2026-12-07T20:19:01Z"
     }
   },
   "history": [
-    {
-      "date": "2026-07-13T16:15:07Z",
-      "new_count": 11,
-      "total_catalog": 320
-    },
     {
       "date": "2026-07-20T13:29:41Z",
       "new_count": 13,
@@ -3032,6 +3139,11 @@
     {
       "date": "2026-11-30T19:47:20Z",
       "new_count": 16,
+      "total_catalog": 320
+    },
+    {
+      "date": "2026-12-07T20:19:01Z",
+      "new_count": 28,
       "total_catalog": 320
     }
   ]
