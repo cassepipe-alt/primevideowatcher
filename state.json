@@ -3043,14 +3043,81 @@
     "tv:318946": {
       "title": "Icons Unearthed: Transformers",
       "first_seen": "2026-12-07T20:19:01Z"
+    },
+    "movie:1871500": {
+      "title": "Ignition",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1780163": {
+      "title": "I'm Chris Hansen",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1450342": {
+      "title": "Bhogi",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1814938": {
+      "title": "A Country Christmas Wish",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1856546": {
+      "title": "Jupiter: A Dreamy Summers Christmas",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1858564": {
+      "title": "The Christmas App",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1842996": {
+      "title": "Christmas at the Campground",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1820925": {
+      "title": "FTX: Descent Into Madness",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1808411": {
+      "title": "Magic in the Mundane",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1655538": {
+      "title": "The One",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1728002": {
+      "title": "Poster Boy: Becoming Zyzz",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1654581": {
+      "title": "Nayyi Navelli",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1846860": {
+      "title": "The Christmas Bowl",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1780468": {
+      "title": "The Rough Patch",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1856480": {
+      "title": "My Pastor 2",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1712453": {
+      "title": "Jurassic Rampage",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1739639": {
+      "title": "RAGEBAIT",
+      "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "tv:345397": {
+      "title": "A Team Called Spain: World Champions 2026",
+      "first_seen": "2026-12-15T02:55:39Z"
     }
   },
   "history": [
-    {
-      "date": "2026-07-20T13:29:41Z",
-      "new_count": 13,
-      "total_catalog": 320
-    },
     {
       "date": "2026-07-27T16:01:43Z",
       "new_count": 11,
@@ -3144,6 +3211,11 @@
     {
       "date": "2026-12-07T20:19:01Z",
       "new_count": 28,
+      "total_catalog": 320
+    },
+    {
+      "date": "2026-12-15T02:55:39Z",
+      "new_count": 18,
       "total_catalog": 320
     }
   ]
