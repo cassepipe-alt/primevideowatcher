@@ -3115,14 +3115,57 @@
     "tv:345397": {
       "title": "A Team Called Spain: World Champions 2026",
       "first_seen": "2026-12-15T02:55:39Z"
+    },
+    "movie:1092934": {
+      "title": "Ministry of Love",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1882841": {
+      "title": "Santa Claus Conquers the Martians",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1761050": {
+      "title": "5 -Our Time as ARASHI-",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1874093": {
+      "title": "Janeane Garofalo: With Further Ado",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1582437": {
+      "title": "Wuthering Heights: The House of the Damned",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1452110": {
+      "title": "Clean Hands",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1751701": {
+      "title": "After Impact",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1501451": {
+      "title": "Do Us Part",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "tv:344608": {
+      "title": "Holey Moley - Mini Golf Extreme",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "tv:346127": {
+      "title": "Pokochaj lub sprzedaj",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "tv:336115": {
+      "title": "Animalogic: Species Deep Dive",
+      "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "tv:308972": {
+      "title": "Balance: A Perimenopause Journey",
+      "first_seen": "2026-12-21T16:23:53Z"
     }
   },
   "history": [
-    {
-      "date": "2026-07-27T16:01:43Z",
-      "new_count": 11,
-      "total_catalog": 320
-    },
     {
       "date": "2026-08-03T16:08:12Z",
       "new_count": 17,
@@ -3216,6 +3259,11 @@
     {
       "date": "2026-12-15T02:55:39Z",
       "new_count": 18,
+      "total_catalog": 320
+    },
+    {
+      "date": "2026-12-21T16:23:53Z",
+      "new_count": 12,
       "total_catalog": 320
     }
   ]
