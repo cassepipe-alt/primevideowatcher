@@ -3163,14 +3163,41 @@
     "tv:308972": {
       "title": "Balance: A Perimenopause Journey",
       "first_seen": "2026-12-21T16:23:53Z"
+    },
+    "movie:1795677": {
+      "title": "An English Christmas Wish",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1886451": {
+      "title": "Hitler: How Germany Lost Itself",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1794929": {
+      "title": "Doosra",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1393398": {
+      "title": "The 3 Killer Pigs",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1283515": {
+      "title": "Verity",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1351033": {
+      "title": "Semolina Pilchard",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1739258": {
+      "title": "Ballroom",
+      "first_seen": "2026-12-28T17:20:28Z"
+    },
+    "movie:1768871": {
+      "title": "Glasses",
+      "first_seen": "2026-12-28T17:20:28Z"
     }
   },
   "history": [
-    {
-      "date": "2026-08-03T16:08:12Z",
-      "new_count": 17,
-      "total_catalog": 320
-    },
     {
       "date": "2026-08-10T08:19:20Z",
       "new_count": 14,
@@ -3264,6 +3291,11 @@
     {
       "date": "2026-12-21T16:23:53Z",
       "new_count": 12,
+      "total_catalog": 320
+    },
+    {
+      "date": "2026-12-28T17:20:28Z",
+      "new_count": 8,
       "total_catalog": 320
     }
   ]
